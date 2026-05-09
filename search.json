@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Lab 5",
+    "section": "",
+    "text": "This is my Quarto website.\n\n\n\n\n\nThis site was created using Quarto — a simple way to build websites with Markdown."
+  },
+  {
+    "objectID": "index.html#hello",
+    "href": "index.html#hello",
+    "title": "Lab 5",
+    "section": "",
+    "text": "This site was created using Quarto — a simple way to build websites with Markdown."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This is a website for my lab 5 CY350 project."
+  }
+]
