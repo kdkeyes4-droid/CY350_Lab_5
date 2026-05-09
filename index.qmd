@@ -1,0 +1,14 @@
+---
+title: "Lab 5"
+---
+
+# Welcome 👋
+
+This is my Quarto website.
+
+## Hello!
+
+---
+
+### About this page
+This site was created using **Quarto** — a simple way to build websites with Markdown.
